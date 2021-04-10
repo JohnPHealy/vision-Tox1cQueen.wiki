@@ -13,5 +13,9 @@ This would be playing with the vision of the player.
 **Figurative**
 
 This would be the deeper meanings and meanings connected to vision. 
-1. Using color and the meanings assonated with them. A way to view vison/sight is people taking in the colors of the world. This could be that everything/everywhere as a color assented to it and I could bring in the part of color theory where each color has emotions tied to it. An example of this could be the newly announced life is strange game with their portray of the emotions being connected to colors. 
+1. Using colour and the meanings assonated with them. A way to view vison/sight is people taking in the colours of the world. This could be that everything/everywhere as a colour assented to it and I could bring in the part of colour theory where each color has emotions tied to it. An example of this could be the newly announced life is strange game with their portray of the emotions being connected to colours. 
 2. Being able to see what people truly are. People do hide who they truly act so being able to see what their inner most personality/self is could be fun. Though I don’t see how to make a game around this concept. 
+
+**Decision**
+
+The uses of colours and their meanings is a concept that I have always loved and been interested by, so to be able to make a game around that concept would be a dream come true for me. It also brings great freedom for me to work in and still provides a solid base idea that I can look back at and know if I am on track. 
