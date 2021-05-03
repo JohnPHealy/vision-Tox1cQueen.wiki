@@ -2,9 +2,9 @@
 
 * Tiles and Player from [Kenny](https://www.kenney.nl/assets/abstract-platformer)
 
-* Church background image from
+* Church background image from [Pixel Join+](http://pixeljoint.com/pixelart/110441.htm?sec=date)(https://opengameart.org/content/minimalist-chinese-temple-tileset)(https://www.artstation.com/artwork/3o1b5D)
 
-* Big door image from 
+* Big door image from [OpenGameArt](https://opengameart.org/content/castle-door)
 
 * Chinse red background image from [OpenGameArt](https://opengameart.org/content/minimalist-chinese-temple-tileset)
 
