@@ -8,6 +8,8 @@
 
 * Chinse red background image from [OpenGameArt](https://opengameart.org/content/minimalist-chinese-temple-tileset)
 
+* Flame image from Me
+
 * Cave blue background image from [ArtStation](https://www.artstation.com/artwork/3o1b5D)
 
 * Meadow green background image from [PNGtree](https://pngtree.com/freebackground/landscape-field-grass-sky-background_331429.html)
