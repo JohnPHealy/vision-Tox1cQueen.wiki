@@ -12,17 +12,17 @@ This is the first and shortest. With this area not having any unique game play e
 ## Blue area
 ![](https://cdn.discordapp.com/attachments/568448936008744981/839573130388307988/blue.PNG)
 
-
+This is the level with the most change, I first had it as a more "standard" water level but with testing that I did I could not make it feel good. So, instead I took the water currents I was using to make a maze like area before to be how you move in the level. So I made the start of this area/level to get uses to the water and what it can do then you go into a maze like area with many different water currents but will lead you to  the end. Since blue has many assertions I wanted to try show them all, with the background image being a cave with the colors closest being darker to show the more depressing emotions tied to it. But in the background having liter colors to show to good side to almost say that you can get past them and reach the sky.
 
 ## Green area
 ![](https://cdn.discordapp.com/attachments/568448936008744981/839573148616884274/green.PNG)
 
+This area was the easiest to make since I know what I wanted in this level, though finetuning was hard for this level. Since I wanted to use wind currents to launch you around the map but depending on angle, speed and height could change the outcome completely. From the testing I got back, people enjoyed this area but was a little enjoyed with the inconstancies and since their were two times were you could not know were you were going so to try make them more constant I had to add some extra geometry to ack like a barrier to stop the player flying away.  Greens 
 
-
-## End area
+## Ending area
 ![](https://cdn.discordapp.com/attachments/568448936008744981/839573162600562758/end.PNG)
 
-
+Now with the journey of collecting parts of your soul you end up back in the same room as before but able to reach the door.
 
 ## Bugs
 When trying to add checkpoints since restarting from the very start was not enjoyable, now it has made the respon code to not work. Even removing the checkpoints did not work and I have not found a way to fix this problem. Now you can work on the death barrier but to get around this I have added invisible air currents next to the wall at the start of the area so you can get back to the start.
