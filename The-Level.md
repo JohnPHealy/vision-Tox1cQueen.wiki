@@ -28,3 +28,5 @@ Now with the journey of collecting parts of your soul you end up back in the sam
 When trying to add checkpoints since restarting from the very start was not enjoyable, now it has made the respon code to not work. Even removing the checkpoints did not work and I have not found a way to fix this problem. Now you can work on the death barrier but to get around this I have added invisible air currents next to the wall at the start of the area so you can get back to the start.
 
 ![](https://cdn.discordapp.com/attachments/568448936008744981/839969165443072000/unknown.png)
+
+In unity, it kept giving errors when I tried to download the WebGL module, so it is sadly it is a downloadable file instead of a game playable in browser. 
