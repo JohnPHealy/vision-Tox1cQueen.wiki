@@ -17,7 +17,7 @@ This is the level with the most change, I first had it as a more "standard" wate
 ## Green area
 ![](https://cdn.discordapp.com/attachments/568448936008744981/839573148616884274/green.PNG)
 
-This area was the easiest to make since I know what I wanted in this level, though finetuning was hard for this level. Since I wanted to use wind currents to launch you around the map but depending on angle, speed and height could change the outcome completely. From the testing I got back, people enjoyed this area but was a little enjoyed with the inconstancies and since their were two times were you could not know were you were going so to try make them more constant I had to add some extra geometry to ack like a barrier to stop the player flying away.  Greens 
+This area was the easiest to make since I know what I wanted in this level, though finetuning was hard for this level. Since I wanted to use wind currents to launch you around the map but depending on angle, speed and height could change the outcome completely. From the testing I got back, people enjoyed this area but was a little enjoyed with the inconstancies and since their were two times were you could not know were you were going so to try make them more constant I had to add some extra geometry to ack like a barrier to stop the player flying away. I wanted to keep these since it felt very good if it all worked out. The open field background represents what green and the emotions connected to it the best with nature/life and youth.
 
 ## Ending area
 ![](https://cdn.discordapp.com/attachments/568448936008744981/839573162600562758/end.PNG)
