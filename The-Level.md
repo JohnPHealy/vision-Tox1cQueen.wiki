@@ -7,7 +7,7 @@ Since I wanted the game to be about a newly created soul, I thought the best pla
 ## Red area
 ![](https://cdn.discordapp.com/attachments/568448936008744981/839573114849591296/red.PNG)
 
-This is the first and shortest. With this area not having any unique game play elements just having it be the way the players get uses to the movement of the game. With the red Chinse background I hope converges intensity and  
+This is the first and shortest. With this area not having any unique game play elements just having it be the way the players get uses to the movement of the game. With the red Chinse background I hope converges intensity and danger. With the only obstacle being fire since that is most represented of red and the emotions tied to red. A lot of the platform layout has changed over playtesting to create more difficulty in some parts but to overall make it flow better. I wanted to try get this feeling of those black and white 2D platformers on the phone that you are a ninja jumping from building to building.  
 
 ## Blue area
 ![](https://cdn.discordapp.com/attachments/568448936008744981/839573130388307988/blue.PNG)
