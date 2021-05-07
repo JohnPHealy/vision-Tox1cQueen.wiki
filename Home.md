@@ -19,3 +19,5 @@ This would be the deeper meanings and meanings connected to vision.
 **Decision**
 
 The uses of colours and their meanings is a concept that I have always loved and been interested by, so to be able to make a game around that concept would be a dream come true for me. It also brings great freedom for me to work in and still provides a solid base idea that I can look back at and know if I am on track. 
+
+[Itch Link](https://toxicqueen.itch.io/spectrum)
